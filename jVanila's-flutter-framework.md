@@ -1,6 +1,6 @@
-Welcome to the jvanila_flutter wiki!
+Welcome to the jvanila's flutter framework wiki!
 
-jVanila Flutter, is a full stack mobile application development framework which is in Alpha stage.
+jVanila's flutter framework, is a full stack mobile application development framework which is in Alpha stage.
 
 What it offers is 
 
